@@ -472,11 +472,11 @@ In the next post, we will talk about **metrics** — because logs can tell you w
 :::info[Observability series]
 This post is part of **Observability for Backend Engineers Who Don't Want Dashboard Theater** - a series about production visibility that tries very hard not to become a collection of expensive screenshots.
 
-| Part | Post                                                                                  |
-| ---- | ------------------------------------------------------------------------------------- |
-| 1    | **Your Logs Are Lying to You** ← you are here                                         |
-| 2    | [Metrics: Because "It Feels Slow" Isn't an SLO](/blog/posts/observability-02-metrics) |
-| 3    | Traces: Following a Request Through the Haunted House _(coming next)_                 |
+| Part | Post                                                                                         |
+| ---- | -------------------------------------------------------------------------------------------- |
+| 1    | **Your Logs Are Lying to You** ← you are here                                                |
+| 2    | [Metrics: Because "It Feels Slow" Isn't an SLO](/blog/posts/observability-02-metrics)        |
+| 3    | [Traces: Following a Request Through the Haunted House](/blog/posts/observability-03-traces) |
 
 :::
 

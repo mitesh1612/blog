@@ -3,7 +3,7 @@ title: "Metrics: Because 'It Feels Slow' Isn't an SLO: Practical Metrics for Bac
 description: "RED and USE methods, picking metrics that actually matter, custom metrics in .NET with System.Diagnostics.Metrics and OpenTelemetry, and the art of not measuring everything just because you can"
 pubDatetime: 2026-05-05T00:00:00Z
 author: Mitesh Shah
-featured: true
+featured: false
 draft: false
 tags:
   - observability
@@ -499,16 +499,16 @@ The practical takeaway:
 - **Watch your cardinality.** Every unique label combination is a time series. High-cardinality labels belong in logs and traces, not metrics.
 - **Connect metrics to SLOs.** Metrics without targets are numbers without meaning.
 
-In the next post, we will talk about **distributed tracing**: following a request through the haunted house of microservices, why your trace waterfall probably looks like abstract art, and where logs, metrics, and traces finally start sharing context through OpenTelemetry.
+In [Part 3 on distributed tracing](/blog/posts/observability-03-traces), we follow a request through the haunted house of microservices, see where the time went, and connect logs, metrics, and traces through OpenTelemetry.
 
 :::info[Observability series]
 This post is part of **Observability for Backend Engineers Who Don't Want Dashboard Theater**, a series about production visibility that tries very hard not to become a collection of expensive screenshots.
 
-| Part | Post                                                                  |
-| ---- | --------------------------------------------------------------------- |
-| 1    | [Your Logs Are Lying to You](/blog/posts/observability-01-logs)       |
-| 2    | **Metrics: Because "It Feels Slow" Isn't an SLO** ← you are here      |
-| 3    | Traces: Following a Request Through the Haunted House _(coming next)_ |
+| Part | Post                                                                                         |
+| ---- | -------------------------------------------------------------------------------------------- |
+| 1    | [Your Logs Are Lying to You](/blog/posts/observability-01-logs)                              |
+| 2    | **Metrics: Because "It Feels Slow" Isn't an SLO** ← you are here                             |
+| 3    | [Traces: Following a Request Through the Haunted House](/blog/posts/observability-03-traces) |
 
 :::
 
