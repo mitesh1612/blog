@@ -332,7 +332,7 @@ Here is a practical checklist for a typical backend service:
 
 - Queue depth / consumer lag
 - Processing rate and duration per message type
-- Dead letter queue size. This one should have an alert on it, always
+- Dead letter queue size. This one should have an alert on it, always. [Part 4](/blog/posts/observability-04-alerts#when-a-cause-deserves-a-page) covers whether that alert should page someone or open a ticket
 
 ### Business metrics
 
@@ -484,7 +484,7 @@ For an order creation endpoint, a reasonable first pass might be:
 
 That is much better than "orders should be fast," which is not an objective. It is a wish wearing a blazer.
 
-You do not need SLOs for every metric. Start with one or two for your most critical endpoints and see how it changes the way your team makes decisions.
+You do not need SLOs for every metric. Start with one or two for your most critical endpoints and see how it changes the way your team makes decisions. In [Part 4](/blog/posts/observability-04-alerts#start-from-the-slo-you-already-have), this SLO becomes the alert that decides when somebody gets woken up.
 
 ## Wrapping up
 
@@ -509,6 +509,7 @@ This post is part of **Observability for Backend Engineers Who Don't Want Dashbo
 | 1    | [Your Logs Are Lying to You](/blog/posts/observability-01-logs)                              |
 | 2    | **Metrics: Because "It Feels Slow" Isn't an SLO** ← you are here                             |
 | 3    | [Traces: Following a Request Through the Haunted House](/blog/posts/observability-03-traces) |
+| 4    | [Alerts That Don't Make You Hate Your Phone](/blog/posts/observability-04-alerts)            |
 
 :::
 
