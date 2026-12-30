@@ -477,6 +477,7 @@ This post is part of **Observability for Backend Engineers Who Don't Want Dashbo
 | 1    | **Your Logs Are Lying to You** ← you are here                                                |
 | 2    | [Metrics: Because "It Feels Slow" Isn't an SLO](/blog/posts/observability-02-metrics)        |
 | 3    | [Traces: Following a Request Through the Haunted House](/blog/posts/observability-03-traces) |
+| 4    | [Alerts That Don't Make You Hate Your Phone](/blog/posts/observability-04-alerts)            |
 
 :::
 

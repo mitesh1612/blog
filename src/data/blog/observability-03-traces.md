@@ -3,7 +3,7 @@ title: "Traces: Following a Request Through the Haunted House: Distributed Traci
 description: "Follow a slow order through .NET services with OpenTelemetry. Learn what to trace, how context crosses HTTP and queues, and how to read the waterfall."
 pubDatetime: 2026-12-24T00:00:00Z
 author: Mitesh Shah
-featured: true
+featured: false
 draft: false
 tags:
   - observability
@@ -951,6 +951,8 @@ The connection between metrics and traces is more subtle. Metrics are aggregated
 2. You query your tracing backend: "show me traces for POST /api/orders where duration > 2s in the last 15 minutes"
 3. You find the slow traces and see exactly where the time was spent
 
+A p99 threshold is a good place to start an investigation and a poor thing to page on. [Part 4](/blog/posts/observability-04-alerts#the-percentile-with-nobody-behind-it) explains what to page on instead.
+
 Some metrics pipelines carry [**exemplars**](https://opentelemetry.io/docs/languages/dotnet/metrics/exemplars/): individual measurements that can carry the active trace and span IDs without making those IDs metric labels. With compatible storage and a linked trace backend, Grafana can take you from a latency graph to one of those traces. An exemplar is a sample, not the trace that caused the p99. If the linked trace wasn't retained, query by route, time, and duration instead.
 
 The correlation is:
@@ -964,7 +966,7 @@ The correlation is:
 
 Start with one route. Collect the framework spans, add a span for the business operation you actually care about, and verify one request at the next service or worker. Then try the investigation in reverse: find the slow route in metrics, open a trace, and look up its logs. If that works, you have something useful even if the dashboard has only one panel.
 
-Next up: **alerts**. Now that we can see the problem, let's decide which ones deserve to wake somebody up.
+Next up: **[alerts](/blog/posts/observability-04-alerts)**. Now that we can see the problem, let's decide which ones deserve to wake somebody up.
 
 :::info[Observability series]
 This post is part of **Observability for Backend Engineers Who Don't Want Dashboard Theater**, a series about production visibility that tries very hard not to become a collection of expensive screenshots.
@@ -974,7 +976,7 @@ This post is part of **Observability for Backend Engineers Who Don't Want Dashbo
 | 1    | [Your Logs Are Lying to You](/blog/posts/observability-01-logs)                       |
 | 2    | [Metrics: Because "It Feels Slow" Isn't an SLO](/blog/posts/observability-02-metrics) |
 | 3    | **Traces: Following a Request Through the Haunted House** ← you are here              |
-| 4    | Alerts That Don't Make You Hate Your Phone _(coming next)_                            |
+| 4    | [Alerts That Don't Make You Hate Your Phone](/blog/posts/observability-04-alerts)     |
 
 :::
 
